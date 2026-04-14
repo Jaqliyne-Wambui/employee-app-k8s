@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: db-config
+data:
+  DB_NAME: "employee_db"
+  DB_HOST: "postgres-service"  # This matches your Postgres Service name
